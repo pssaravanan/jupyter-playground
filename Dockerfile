@@ -21,4 +21,4 @@ EXPOSE 8888
 
 # Start the notebook server with the notebook directory set to the notebooks volume.
 # For production you should set a token or password via environment variables (JUPYTER_TOKEN / JUPYTER_PASSWORD).
-CMD ["start-notebook.sh", "--NotebookApp.notebook_dir=/home/jovyan/notebooks"]
+CMD ["start-notebook.sh", "--dir", "/home/jovyan/notebooks"]

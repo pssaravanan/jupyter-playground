@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  jupyter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: jupyter-custom:latest
+    container_name: jupyter-notebook
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./notebooks:/home/saravanan/notebooks
+      - ./data:/home/saravanan/data
+    environment:
+      # Set JUPYTER_TOKEN or JUPYTER_PASSWORD to secure the server
+      - JUPYTER_TOKEN=${JUPYTER_TOKEN:-}
+      - JUPYTER_PASSWORD=${JUPYTER_PASSWORD:-}
+      # propagate CI or DOCKER_CONTAINER if needed
+      - DOCKER_CONTAINER=1
+    restart: unless-stopped
+    tty: true
+    stdin_open: true

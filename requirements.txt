@@ -1,0 +1,33 @@
+# Jupyter core + common kernels/extensions and useful data-science libraries
+jupyter
+jupyterlab
+notebook
+ipykernel
+ipywidgets
+widgetsnbextension
+nbconvert
+nbformat
+jupyter-client
+jupyter-console
+
+# Core dependencies often required by Jupyter
+tornado>=6.0
+traitlets
+prometheus-client
+
+# Common data/science/visualization libraries
+ipython
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+plotly
+
+# Database / DB drivers (optional, uncomment if needed)
+# sqlalchemy
+# psycopg2-binary
+
+# Optional: interactive terminal UI
+prompt-toolkit

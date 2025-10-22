@@ -7,6 +7,13 @@ RUN mkdir -p /home/jovyan/notebooks /home/jovyan/data \
 
 USER jovyan
 
+# Copy requirements and install Python packages
+# We switch to root briefly to perform system-level installs if needed, then return to jovyan
+USER root
+COPY --chown=jovyan:users requirements.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.txt && rm /tmp/requirements.txt
+USER jovyan
+
 # Declare volumes so they can be mounted separately by consumers of the image
 VOLUME ["/home/jovyan/notebooks", "/home/jovyan/data"]
 

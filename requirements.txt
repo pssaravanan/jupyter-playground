@@ -1,20 +1,3 @@
-# Jupyter core + common kernels/extensions and useful data-science libraries
-jupyter
-jupyterlab
-notebook
-ipykernel
-ipywidgets
-widgetsnbextension
-nbconvert
-nbformat
-jupyter-client
-jupyter-console
-
-# Core dependencies often required by Jupyter
-tornado>=6.0
-traitlets
-prometheus-client
-
 # Common data/science/visualization libraries
 ipython
 numpy
